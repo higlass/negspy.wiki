@@ -40,4 +40,15 @@ Y
 MT
 ```
 
-That's all. Now we can add a test to `test/coordinates_test.py` and make sure it works.
+Now we can add a test to `test/coordinates_test.py` and make sure it works. Run the test using:
+
+```
+nosetest test/
+```
+
+Finally, we can commit our changes, bump the version and upload to pypi:
+
+```
+bumpversion minor
+python setup.py sdist upload -r pypi
+```
