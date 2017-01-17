@@ -5,6 +5,12 @@ From the repository's root directory:
 ```
 mkdir negspy/data/b37
 ```
+We need to create two new files:
+
+```
+negspy/data/b37/chromInfo.txt
+negspy/data/b37/chromOrder.txt
+```
 
 The `b37` genome is a little difficult because it's not on UCSC's list of genomes. To get the information about chromosome sizes, one needs to download the reference genome bundle from the [Broad Institute](ftp://ftp.broadinstitute.org/pub/svtoolkit/reference_metadata_bundles/), extract the file and look in the `bwa1/Homo_sapiens_assembly19.fasta.ann` file. From this file, one can extract the chromosome names and their sizes. These need to be placed in a file in the previously created directory (`negspy/data/b37/chromInfo.txt`):
 
