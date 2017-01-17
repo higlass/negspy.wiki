@@ -18,6 +18,7 @@ Y   59373566
 19  59128983
 22  51304566
 21  48129895
+MT  16569
 ```
 
 The ordering in `chromInfo.txt` is unimportant as it will be specified in `negspy/data/b37/chromOrder.txt`:
@@ -30,6 +31,7 @@ The ordering in `chromInfo.txt` is unimportant as it will be specified in `negsp
 22
 X
 Y
-M
+MT
 ```
 
+That's all. Now we can add a test to `test/coordinates_test.py` and make sure it works.
